@@ -1,3 +1,3 @@
 
 # 写一个把两个数字相加的函数
-print("练习回滚")
+def add_numbers(num1, num2):
